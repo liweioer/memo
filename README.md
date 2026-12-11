@@ -105,7 +105,7 @@ macOS 项目的原教程包含修改应用签名等操作，执行前请阅读�
 
 ### **Windows 用户可以参考下面这套简易三步法**，把聊天记录做成年度报告：
 
-![三图预览\.jpg](图片和附件/三图预览.jpg)
+![三图预览\.jpg](assets/三图预览.jpg)
 
 1. **导出记录**：使用 Moect 导出想要总结的对话，选择 JSON 格式。
 
@@ -117,9 +117,9 @@ macOS 项目的原教程包含修改应用签名等操作，执行前请阅读�
 
 具体操作和提示词见下方三张教程图。
 
-![image\.png](图片和附件/image.png)
+![image\.png](assets/image.png)
 
-![0d4c8db7516ac1dcc37eac1b8460b2ec\.jpg](图片和附件/0d4c8db7516ac1dcc37eac1b8460b2ec.jpg)
+![0d4c8db7516ac1dcc37eac1b8460b2ec\.jpg](assets/0d4c8db7516ac1dcc37eac1b8460b2ec.jpg)
 
 # 使用声明
 
